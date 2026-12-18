@@ -102,7 +102,3 @@ Through this project, I aim to gain practical experience in:
 Maha - Linux System Monitor is a practical learning project that demonstrates the use of Linux commands and Bash scripting for basic system monitoring.
 
 It provides an opportunity to understand Linux administration concepts, work with system resources, and develop hands-on scripting skills.
-
----
-
-**Developed by:** Maha
